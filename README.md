@@ -2,6 +2,10 @@
 
 I’m a full-stack software developer based in Johannesburg, South Africa, and the founder of TimeShift Digital. I build and maintain websites, Android apps and business systems. I completed a Bachelor of Computer and Information Sciences in Application Development at Emeris.
 
+## Featured project
+
+[Stellar fleet fuel benchmark](https://github.com/ST10434057/fleet-fuel-benchmark-demo) is a runnable example of my fleet analytics work. It computes kilometres per litre from completed refuelling cycles, compares each result with the same vehicle’s route history and flags outliers for review. The public demo uses synthetic data.
+
 ## Selected projects
 
 | Project | What it does | Stack |
